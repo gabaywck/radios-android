@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Radios Android para cualquier Vehículo · Pide la tuya por WhatsApp</title>
+<meta name="description" content="Instalación profesional de radios Android para cualquier coche: Android Auto, CarPlay, GPS y pantalla táctil, con un precio único que incluye radio y montaje. Pide cita por WhatsApp."/>
+<meta name="robots" content="index, follow"/>
+
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+
+<!-- ⚠️ REEMPLAZAR "https://www.radiosandroid.example/" por el dominio real cuando lo tengas (canonical, og:url, og:image, twitter:image y JSON-LD) -->
+<link rel="canonical" href="https://www.radiosandroid.example/"/>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%93%BB%3C/text%3E%3C/svg%3E"/>
+
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="Radios Android para cualquier Vehículo"/>
+<meta property="og:title" content="Radios Android para cualquier Vehículo · Pide la tuya por WhatsApp"/>
+<meta property="og:description" content="Instalación profesional de radios Android: Android Auto, CarPlay, GPS y pantalla táctil, con precio único (radio + montaje). Pide cita por WhatsApp."/>
+<meta property="og:image" content="assets/img/hero_dashboard.jpg"/>
+<meta property="og:locale" content="es_ES"/>
+
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Radios Android para cualquier Vehículo"/>
+<meta name="twitter:description" content="Instalación profesional de radios Android, con precio único (radio + montaje). Pide cita por WhatsApp."/>
+<meta name="twitter:image" content="assets/img/hero_dashboard.jpg"/>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoRepair",
+  "name": "Radios Android para cualquier Vehículo",
+  "image": "assets/img/hero_dashboard.jpg",
+  "telephone": "+34663543982",
+  "priceRange": "€€",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Polígono Biarritz, 37",
+    "addressLocality": "Amorebieta-Etxano",
+    "addressRegion": "Bizkaia",
+    "postalCode": "48340",
+    "addressCountry": "ES"
+  },
+  "areaServed": "ES",
+  "sameAs": []
+}
+</script>
+
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+
+:root{
+  --bg:#0b1420;
+  --bg2:#111d2f;
+  --card:#16233a;
+  --line:#283a54;
+  --accent:#4f8fd1;
+  --accent2:#3a6fa8;
+  --accent-light:#8ec0ef;
+  --wa:#25d366;
+  --wa2:#1eb857;
+  --white:#eef2f8;
+  --muted:#94a3b8;
+}
+
+html{scroll-behavior:smooth;font-size:16px}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--white);line-height:1.65;overflow-x:hidden}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif;font-weight:600;line-height:1.1}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+img{max-width:100%;display:block}
+
+.wrap{max-width:1240px;margin:0 auto;padding:0 1.5rem}
+
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:translateY(0)}
+.reveal-delay-1{transition-delay:.1s}
+.reveal-delay-2{transition-delay:.2s}
+.reveal-delay-3{transition-delay:.3s}
+
+.tag{display:inline-flex;align-items:center;gap:.4rem;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;font-size:.75rem;color:var(--accent-light);background:rgba(79,143,209,.12);border:1px solid rgba(79,143,209,.35);padding:.4rem .9rem;border-radius:99px}
+
+/* ───────── WHATSAPP FAB ───────── */
+.wa-fab{
+  position:fixed;bottom:1.5rem;right:1.5rem;z-index:500;width:60px;height:60px;border-radius:50%;
+  background:linear-gradient(135deg,#25d366,#1eb857);color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.6rem;
+  box-shadow:0 10px 26px rgba(37,211,102,.4);transition:transform .2s,box-shadow .2s;
+}
+.wa-fab:hover{transform:scale(1.06);box-shadow:0 12px 30px rgba(37,211,102,.55)}
+
+/* ───────── COOKIE BANNER ───────── */
+#cookie-banner{position:fixed;left:0;right:0;bottom:0;z-index:600;background:var(--bg2);border-top:1px solid var(--line);padding:1rem 1.5rem;display:none}
+#cookie-banner.show{display:block}
+.cookie-inner{max-width:1100px;margin:0 auto;display:flex;gap:1.5rem;align-items:center;flex-wrap:wrap}
+.cookie-text{font-size:.85rem;color:var(--muted);flex:1;min-width:240px}
+.cookie-btns{display:flex;gap:.6rem}
+.cookie-btn{padding:.55rem 1.2rem;border-radius:99px;border:1px solid var(--line);background:transparent;color:var(--white);font-weight:600;cursor:pointer;font-size:.85rem}
+.cookie-accept{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+
+/* ───────── HEADER ───────── */
+header{position:sticky;top:0;z-index:400;background:rgba(10,15,30,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);transition:box-shadow .3s}
+.masthead{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;padding:1rem 1.5rem;max-width:1240px;margin:0 auto}
+.mast-logo{display:flex;align-items:center;gap:.6rem;font-family:'Space Grotesk',sans-serif;font-size:1.15rem;font-weight:600}
+.mast-logo .emoji{font-size:1.6rem}
+.nav-links{display:flex;gap:1.8rem;align-items:center}
+.nav-links a{font-size:.9rem;font-weight:600;color:var(--muted)}
+.nav-links a:hover{color:var(--accent-light)}
+.nav-btn{background:linear-gradient(135deg,#25d366,#1eb857)!important;color:#04150c!important;padding:.65rem 1.3rem;border-radius:99px;font-weight:700!important}
+.ham{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:.4rem}
+.ham span{width:24px;height:2px;background:var(--white)}
+.mobile-nav{position:fixed;top:0;left:0;right:0;bottom:0;background:var(--bg);z-index:390;display:flex;flex-direction:column;padding:6rem 2rem 2rem;gap:1.5rem;transform:translateX(100%);transition:transform .3s ease}
+.mobile-nav.open{transform:translateX(0)}
+.mobile-nav a{font-family:'Space Grotesk',sans-serif;font-size:1.5rem}
+.m-btn{background:var(--wa);color:#04150c;text-align:center;padding:.9rem;border-radius:99px;font-weight:700}
+@media(max-width:900px){.nav-links{display:none}.ham{display:flex}}
+
+/* ───────── HERO ───────── */
+#hero{position:relative;padding:4.5rem 1.5rem 4rem;overflow:hidden;isolation:isolate}
+#hero::before{
+  content:'';position:absolute;inset:-20px;z-index:-2;
+  background:url('assets/img/hero_dashboard.jpg') center 30%/cover no-repeat;
+  filter:brightness(.32) saturate(1.3);transform:scale(1.03);
+}
+#hero::after{
+  content:'';position:absolute;inset:0;z-index:-1;
+  background:radial-gradient(ellipse 70% 60% at 30% 20%,rgba(79,143,209,.22) 0%,transparent 60%),
+             linear-gradient(180deg,rgba(10,15,30,.55) 0%,rgba(10,15,30,.8) 65%,var(--bg) 100%);
+}
+.hero-grid{max-width:900px;margin:0 auto;display:flex;flex-direction:column;align-items:center;text-align:center;gap:1.2rem}
+.hero-grid h1{font-size:clamp(2.2rem,6vw,3.8rem);letter-spacing:.2px}
+.hero-grid h1 .hl{color:var(--accent-light);position:relative}
+.hero-desc{color:#d7dcf0;max-width:600px;font-size:1.12rem}
+.hero-ctas{display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;margin-top:.5rem}
+.btn{display:inline-flex;align-items:center;gap:.6rem;padding:1rem 1.8rem;font-weight:700;font-size:.98rem;border-radius:99px;transition:transform .15s,box-shadow .15s,background .15s}
+.btn-primary{background:linear-gradient(135deg,#25d366,#1eb857);color:#04150c;box-shadow:0 8px 22px rgba(37,211,102,.4)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(37,211,102,.55)}
+.btn-outline{background:rgba(255,255,255,.06);border:2px solid var(--line);color:var(--white)}
+.btn-outline:hover{border-color:var(--accent);color:var(--accent-light)}
+.trust-row{display:flex;gap:1.8rem;flex-wrap:wrap;justify-content:center;margin-top:1.6rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.12)}
+.trust-row div{display:flex;align-items:center;gap:.5rem;font-size:.85rem;color:var(--muted);font-weight:600}
+.trust-row .ic{font-size:1.2rem}
+
+/* ───────── SECTION HEADERS ───────── */
+.sec-head{text-align:center;max-width:640px;margin:0 auto;padding:4.5rem 1.5rem 0}
+.sec-head .tag{margin-bottom:1rem}
+.sec-head h2{font-size:clamp(1.9rem,4.5vw,2.8rem)}
+.sec-head p{color:var(--muted);margin-top:.8rem}
+
+/* ───────── MODELOS ───────── */
+#modelos{padding-bottom:4.5rem}
+.model-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;max-width:1240px;margin:2.5rem auto 0;padding:0 1.5rem}
+.model-card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:1.6rem;transition:transform .2s,border-color .2s}
+.model-card:hover{transform:translateY(-4px);border-color:var(--accent)}
+.model-card .m-icon{font-size:2.2rem;margin-bottom:.7rem}
+.model-card h3{font-size:1.25rem;margin-bottom:.4rem}
+.model-card p{color:var(--muted);font-size:.9rem;margin-bottom:1.1rem;min-height:2.6rem}
+.model-card a{display:inline-flex;align-items:center;gap:.4rem;font-weight:700;color:var(--accent-light);font-size:.88rem}
+.model-card a:hover{color:var(--white)}
+@media(max-width:900px){.model-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.model-grid{grid-template-columns:1fr}}
+
+/* ───────── CARACTERÍSTICAS ───────── */
+#caracteristicas{background:var(--bg2);padding:4.5rem 0 5rem;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.feat-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;max-width:1240px;margin:2.5rem auto 0;padding:0 1.5rem;align-items:center}
+.feat-img{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line)}
+.feat-img img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.feat-img .badge-float{position:absolute;bottom:1rem;left:1rem;background:rgba(10,15,30,.85);border:1px solid var(--accent);color:var(--accent-light);padding:.5rem 1rem;border-radius:99px;font-weight:700;font-size:.8rem;backdrop-filter:blur(6px)}
+.feat-list{display:flex;flex-direction:column;gap:1.3rem}
+.feat-item{display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start}
+.feat-item .fi{width:46px;height:46px;border-radius:14px;background:rgba(79,143,209,.14);display:flex;align-items:center;justify-content:center;font-size:1.4rem;flex-shrink:0}
+.feat-item b{display:block;font-size:1.05rem;margin-bottom:.2rem}
+.feat-item span{color:var(--muted);font-size:.92rem}
+@media(max-width:860px){.feat-grid{grid-template-columns:1fr}}
+
+/* ───────── PASOS ───────── */
+#pasos{padding:4.5rem 0 5rem}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;max-width:1240px;margin:2.5rem auto 0;padding:0 1.5rem}
+.step{position:relative;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:2rem 1.6rem;text-align:center}
+.step .s-num{position:absolute;top:-16px;left:50%;transform:translateX(-50%);width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-family:'Space Grotesk',sans-serif}
+.step .s-icon{font-size:2.2rem;margin:.6rem 0 .8rem}
+.step h3{font-size:1.1rem;margin-bottom:.5rem}
+.step p{color:var(--muted);font-size:.9rem}
+@media(max-width:860px){.steps{grid-template-columns:1fr}}
+
+/* ───────── CONFIANZA ───────── */
+#confianza{background:var(--bg2);padding:4.5rem 0 5rem;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;max-width:1240px;margin:2.5rem auto 0;padding:0 1.5rem}
+.trust-card{text-align:center;padding:1.6rem 1rem}
+.trust-card .t-icon{font-size:2.4rem;margin-bottom:.7rem}
+.trust-card b{display:block;font-size:1rem;margin-bottom:.3rem}
+.trust-card span{color:var(--muted);font-size:.85rem}
+@media(max-width:860px){.trust-grid{grid-template-columns:repeat(2,1fr)}}
+
+/* ───────── TALLER ───────── */
+#taller{padding:4.5rem 0 5rem}
+.taller-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:2rem;max-width:1240px;margin:2.5rem auto 0;padding:0 1.5rem;align-items:stretch}
+.taller-info{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:2rem;display:flex;flex-direction:column;gap:1.4rem}
+.taller-info h3{font-size:.78rem;text-transform:uppercase;letter-spacing:1.5px;color:var(--accent-light);font-weight:700;margin-bottom:.3rem}
+.taller-info p{color:var(--white);font-size:1rem}
+.taller-info a{color:var(--accent-light);font-weight:600}
+.taller-info .btn{margin-top:.4rem;align-self:flex-start}
+.taller-map{border-radius:20px;overflow:hidden;border:1px solid var(--line);min-height:280px}
+.taller-map iframe{width:100%;height:100%;min-height:280px;border:0;filter:grayscale(.3) invert(.92) contrast(.92)}
+@media(max-width:860px){.taller-grid{grid-template-columns:1fr}}
+
+/* ───────── FAQ ───────── */
+#faq{padding:4.5rem 0 5rem;max-width:820px;margin:0 auto}
+.faq-list{margin-top:2.5rem;padding:0 1.5rem;display:flex;flex-direction:column;gap:.8rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:none;color:var(--white);padding:1.2rem 1.4rem;font-family:'Inter',sans-serif;font-weight:600;font-size:1rem;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.faq-q .plus{font-size:1.3rem;color:var(--accent-light);transition:transform .25s;flex-shrink:0}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.4rem 1.2rem;color:var(--muted);font-size:.92rem}
+.faq-item.open .faq-a{max-height:220px}
+
+/* ───────── CTA FINAL ───────── */
+#cta{padding:5rem 1.5rem;background:linear-gradient(135deg,#16283f,var(--bg) 70%);text-align:center}
+#cta h2{font-size:clamp(2rem,5vw,3rem);margin-bottom:.8rem}
+#cta p{color:var(--muted);max-width:520px;margin:0 auto 1.8rem}
+
+/* ───────── FOOTER ───────── */
+footer{border-top:1px solid var(--line);padding:2.2rem 1.5rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;font-size:.82rem;color:var(--muted)}
+footer .f-links{display:flex;gap:1.2rem}
+footer .f-links button{background:none;border:none;color:var(--muted);cursor:pointer;font-family:inherit;font-size:inherit;text-decoration:underline}
+
+/* ───────── MODALS ───────── */
+.modal-overlay{position:fixed;inset:0;background:rgba(6,8,16,.85);z-index:900;display:none;align-items:center;justify-content:center;padding:1.5rem}
+.modal-overlay.show{display:flex}
+.modal-box{background:var(--bg2);border:1px solid var(--line);border-radius:16px;max-width:640px;max-height:80vh;overflow-y:auto;padding:2rem}
+.modal-box h2{margin-bottom:1rem;font-size:1.4rem}
+.modal-box p{color:var(--muted);margin-bottom:.8rem;font-size:.95rem}
+.modal-close{float:right;background:none;border:none;color:var(--white);font-size:1.4rem;cursor:pointer}
+</style>
+</head>
+<body>
+
+<a href="https://wa.me/34663543982?text=Hola!%20Quiero%20informaci%C3%B3n%20sobre%20las%20radios%20Android%20para%20mi%20coche%20%F0%9F%9A%97" target="_blank" class="wa-fab" aria-label="WhatsApp">💬</a>
+
+<div id="cookie-banner">
+  <div class="cookie-inner">
+    <p class="cookie-text">Usamos cookies propias para mejorar tu experiencia. Más info en nuestra <button class="cookie-btn" style="border:none;padding:0;text-decoration:underline;display:inline" onclick="openModal('modal-privacidad')">Política de Privacidad</button>.</p>
+    <div class="cookie-btns">
+      <button class="cookie-btn" onclick="setCookieConsent(false)">Rechazar</button>
+      <button class="cookie-btn cookie-accept" onclick="setCookieConsent(true)">Aceptar</button>
+    </div>
+  </div>
+</div>
+
+<header id="nav">
+  <div class="masthead">
+    <a href="#" class="mast-logo"><span class="emoji">📻</span>Radios Android <span style="color:var(--accent-light)">·</span> Cualquier Vehículo</a>
+    <ul class="nav-links">
+      <li><a href="#modelos">Modelos</a></li>
+      <li><a href="#caracteristicas">Características</a></li>
+      <li><a href="#pasos">Cómo funciona</a></li>
+      <li><a href="#taller">El taller</a></li>
+      <li><a href="#faq">Preguntas</a></li>
+      <li><a href="https://wa.me/34663543982?text=Hola!%20Quiero%20informaci%C3%B3n%20sobre%20las%20radios%20Android%20para%20mi%20coche%20%F0%9F%9A%97" target="_blank" class="nav-btn">💬 WhatsApp</a></li>
+    </ul>
+    <button class="ham" id="ham" aria-label="Menú"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="mobile-nav" id="mobileNav">
+  <a href="#modelos" onclick="closeMenu()">Modelos</a>
+  <a href="#caracteristicas" onclick="closeMenu()">Características</a>
+  <a href="#pasos" onclick="closeMenu()">Cómo comprar</a>
+  <a href="#taller" onclick="closeMenu()">El taller</a>
+  <a href="#faq" onclick="closeMenu()">Preguntas</a>
+  <a href="https://wa.me/34663543982?text=Hola!%20Quiero%20informaci%C3%B3n%20sobre%20las%20radios%20Android%20para%20mi%20coche%20%F0%9F%9A%97" target="_blank" class="m-btn" onclick="closeMenu()">💬 Escribir por WhatsApp</a>
+</div>
+
+<!-- ── HERO ── -->
+<section id="hero">
+  <div class="hero-grid">
+    <div class="reveal in">
+      <span class="tag">Android Auto · CarPlay · GPS</span>
+      <h1 style="margin-top:1rem">Convierte tu coche en un <span class="hl">smartphone gigante</span></h1>
+      <p class="hero-desc" style="margin:1rem auto">Te instalamos una radio Android para <b>cualquier marca y modelo</b> de coche: pantalla táctil, GPS, cámara trasera y todas tus apps favoritas. Nos escribes por WhatsApp, te decimos si tu coche es compatible y te damos un <b>precio único</b> que incluye la radio y el montaje en nuestro taller de Amorebieta.</p>
+      <div class="hero-ctas">
+        <a href="https://wa.me/34663543982?text=Hola!%20Quiero%20saber%20qu%C3%A9%20radio%20Android%20me%20sirve%20para%20mi%20coche%20%F0%9F%9A%97" target="_blank" class="btn btn-primary">💬 Consultar mi modelo</a>
+        <a href="#modelos" class="btn btn-outline">Ver modelos</a>
+      </div>
+      <div class="trust-row">
+        <div><span class="ic">🔧</span> Instalación en nuestro taller</div>
+        <div><span class="ic">🛡️</span> Garantía incluida</div>
+        <div><span class="ic">💶</span> Precio único, sin sorpresas</div>
+        <div><span class="ic">🔒</span> Sin compromiso</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── MODELOS ── -->
+<section id="modelos">
+  <div class="sec-head reveal">
+    <span class="tag">Compatibilidad</span>
+    <h2>Elige tu marca, te decimos el modelo exacto</h2>
+    <p>Cada radio se adapta al marco original de tu salpicadero. Escríbenos tu marca y modelo por WhatsApp y te confirmamos la radio que encaja perfecta.</p>
+  </div>
+  <div class="model-grid">
+    <div class="model-card reveal">
+      <div class="m-icon">🚙</div>
+      <h3>Volkswagen</h3>
+      <p>Golf, Passat, Polo, Tiguan y más.</p>
+      <a href="https://wa.me/34663543982?text=Hola!%20Tengo%20un%20Volkswagen%2C%20%C2%BFqu%C3%A9%20radio%20Android%20me%20sirve%3F" target="_blank">Consultar →</a>
+    </div>
+    <div class="model-card reveal reveal-delay-1">
+      <div class="m-icon">🚗</div>
+      <h3>Toyota</h3>
+      <p>Corolla, RAV4, Yaris, C-HR y más.</p>
+      <a href="https://wa.me/34663543982?text=Hola!%20Tengo%20un%20Toyota%2C%20%C2%BFqu%C3%A9%20radio%20Android%20me%20sirve%3F" target="_blank">Consultar →</a>
+    </div>
+    <div class="model-card reveal reveal-delay-2">
+      <div class="m-icon">🚕</div>
+      <h3>Peugeot</h3>
+      <p>208, 308, 2008, 3008 y más.</p>
+      <a href="https://wa.me/34663543982?text=Hola!%20Tengo%20un%20Peugeot%2C%20%C2%BFqu%C3%A9%20radio%20Android%20me%20sirve%3F" target="_blank">Consultar →</a>
+    </div>
+    <div class="model-card reveal">
+      <div class="m-icon">🚘</div>
+      <h3>Seat</h3>
+      <p>Ibiza, León, Arona, Ateca y más.</p>
+      <a href="https://wa.me/34663543982?text=Hola!%20Tengo%20un%20Seat%2C%20%C2%BFqu%C3%A9%20radio%20Android%20me%20sirve%3F" target="_blank">Consultar →</a>
+    </div>
+    <div class="model-card reveal reveal-delay-1">
+      <div class="m-icon">🚖</div>
+      <h3>Renault</h3>
+      <p>Clio, Megane, Captur y más.</p>
+      <a href="https://wa.me/34663543982?text=Hola!%20Tengo%20un%20Renault%2C%20%C2%BFqu%C3%A9%20radio%20Android%20me%20sirve%3F" target="_blank">Consultar →</a>
+    </div>
+    <div class="model-card reveal reveal-delay-2">
+      <div class="m-icon">✨</div>
+      <h3>Tu marca no está aquí</h3>
+      <p>Tenemos modelos universales y específicos para casi cualquier vehículo.</p>
+      <a href="https://wa.me/34663543982?text=Hola!%20Quiero%20saber%20qu%C3%A9%20radio%20Android%20me%20sirve%20para%20mi%20coche%20%F0%9F%9A%97" target="_blank">Preguntar por mi coche →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ── CARACTERÍSTICAS ── -->
+<section id="caracteristicas">
+  <div class="sec-head reveal" style="padding-top:0">
+    <span class="tag">Qué incluye</span>
+    <h2>Todo lo que le falta a tu radio de serie</h2>
+  </div>
+  <div class="feat-grid">
+    <div class="feat-img reveal">
+      <img src="assets/img/android_auto_screen.jpg" alt="Pantalla de radio Android con Android Auto en un coche"/>
+      <span class="badge-float">📱 Android Auto listo</span>
+    </div>
+    <div class="feat-list reveal reveal-delay-1">
+      <div class="feat-item"><div class="fi">📲</div><div><b>Android Auto &amp; CarPlay</b><span>Conecta tu móvil y usa Maps, WhatsApp y Spotify desde la pantalla del coche.</span></div></div>
+      <div class="feat-item"><div class="fi">🗺️</div><div><b>GPS integrado</b><span>Navegación sin depender siempre del móvil.</span></div></div>
+      <div class="feat-item"><div class="fi">📸</div><div><b>Cámara trasera compatible</b><span>Aparca sin sustos, con guías en pantalla.</span></div></div>
+      <div class="feat-item"><div class="fi">📶</div><div><b>WiFi &amp; Bluetooth</b><span>Llamadas manos libres y música sin cables.</span></div></div>
+      <div class="feat-item"><div class="fi">🔧</div><div><b>Instalación profesional incluida en el servicio</b><span>La montamos nosotros en nuestro taller de Amorebieta, con el marco adaptador de tu modelo. Tú solo traes el coche.</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ── PASOS ── -->
+<section id="pasos">
+  <div class="sec-head reveal">
+    <span class="tag">Cómo funciona</span>
+    <h2>Tres pasos y ya tienes la tuya</h2>
+    <p>Nada de formularios eternos ni pasarelas raras: hablas con una persona de verdad por WhatsApp.</p>
+  </div>
+  <div class="steps">
+    <div class="step reveal"><span class="s-num">1</span><div class="s-icon">🚗</div><h3>Cuéntanos tu coche</h3><p>Marca, modelo y año. Te decimos al instante qué radio te sirve.</p></div>
+    <div class="step reveal reveal-delay-1"><span class="s-num">2</span><div class="s-icon">💬</div><h3>Confirmamos por WhatsApp</h3><p>Te damos el precio total (radio + instalación) y una cita en el taller.</p></div>
+    <div class="step reveal reveal-delay-2"><span class="s-num">3</span><div class="s-icon">🔧</div><h3>Te la instalamos</h3><p>Traes el coche a nuestro taller en Amorebieta y sales con la radio ya montada y funcionando.</p></div>
+  </div>
+</section>
+
+<!-- ── CONFIANZA ── -->
+<section id="confianza">
+  <div class="sec-head reveal" style="padding-top:0">
+    <span class="tag">Compra segura</span>
+    <h2>Sin sustos, sin letra pequeña</h2>
+  </div>
+  <div class="trust-grid">
+    <div class="trust-card reveal"><div class="t-icon">🛡️</div><b>Garantía incluida</b><span>Cubrimos cualquier fallo de fábrica.</span></div>
+    <div class="trust-card reveal reveal-delay-1"><div class="t-icon">💶</div><b>Precio cerrado</b><span>Radio e instalación en un único precio, sin sorpresas.</span></div>
+    <div class="trust-card reveal reveal-delay-2"><div class="t-icon">💬</div><b>Trato directo</b><span>Hablas con una persona, no con un bot.</span></div>
+    <div class="trust-card reveal reveal-delay-3"><div class="t-icon">🤝</div><b>Sin compromiso</b><span>Preguntas y decides tú, sin presión.</span></div>
+  </div>
+</section>
+
+<!-- ── TALLER ── -->
+<section id="taller">
+  <div class="sec-head reveal" style="padding-top:0">
+    <span class="tag">Instalación</span>
+    <h2>Ven a nuestro taller</h2>
+    <p>Aquí te instalamos la radio: sin prisas, con el marco adaptador correcto y todo lo necesario a mano.</p>
+  </div>
+  <div class="taller-grid">
+    <div class="taller-info reveal">
+      <div>
+        <h3>Dirección</h3>
+        <p>Polígono Biarritz, 37<br/>48340 Amorebieta-Etxano, Bizkaia</p>
+      </div>
+      <div>
+        <h3>WhatsApp</h3>
+        <p><a href="https://wa.me/34663543982" target="_blank">663 54 39 82</a></p>
+      </div>
+      <a href="https://wa.me/34663543982?text=Hola!%20Quiero%20pedir%20cita%20para%20instalar%20una%20radio%20Android%20en%20mi%20coche" target="_blank" class="btn btn-primary">💬 Pedir cita</a>
+    </div>
+    <div class="taller-map reveal reveal-delay-1">
+      <iframe src="https://maps.google.com/maps?q=Pol%C3%ADgono+Biarritz+37+48340+Amorebieta-Etxano&output=embed&z=15" loading="lazy" allowfullscreen title="Ubicación del taller"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ── FAQ ── -->
+<section id="faq">
+  <div class="sec-head reveal">
+    <span class="tag">Dudas frecuentes</span>
+    <h2>Preguntas y respuestas</h2>
+  </div>
+  <div class="faq-list">
+    <div class="faq-item reveal">
+      <button class="faq-q" onclick="toggleFaq(this)">¿La radio sirve para mi coche? <span class="plus">+</span></button>
+      <div class="faq-a"><p>Tenemos radios universales y específicas por marco de marca y modelo. Escríbenos marca, modelo y año por WhatsApp y te confirmamos la que encaja.</p></div>
+    </div>
+    <div class="faq-item reveal">
+      <button class="faq-q" onclick="toggleFaq(this)">¿Traen Android Auto y Apple CarPlay? <span class="plus">+</span></button>
+      <div class="faq-a"><p>Sí, la mayoría de nuestros modelos los incluyen de fábrica. Te lo confirmamos según el modelo exacto que necesites.</p></div>
+    </div>
+    <div class="faq-item reveal">
+      <button class="faq-q" onclick="toggleFaq(this)">¿Tengo que instalarla yo? <span class="plus">+</span></button>
+      <div class="faq-a"><p>No. Nos encargamos nosotros: traes el coche a nuestro taller en Amorebieta-Etxano y te la dejamos montada y funcionando.</p></div>
+    </div>
+    <div class="faq-item reveal">
+      <button class="faq-q" onclick="toggleFaq(this)">¿Cuánto cuesta? <span class="plus">+</span></button>
+      <div class="faq-a"><p>Te damos un único precio que incluye la radio y la instalación, según el modelo de tu coche. Te lo confirmamos por WhatsApp antes de que decidas nada.</p></div>
+    </div>
+    <div class="faq-item reveal">
+      <button class="faq-q" onclick="toggleFaq(this)">¿Qué garantía tiene? <span class="plus">+</span></button>
+      <div class="faq-a"><p>Tanto la radio como la instalación incluyen garantía. Te explicamos las condiciones exactas por WhatsApp según el modelo elegido.</p></div>
+    </div>
+    <div class="faq-item reveal">
+      <button class="faq-q" onclick="toggleFaq(this)">¿Cómo se paga? <span class="plus">+</span></button>
+      <div class="faq-a"><p>Primero te confirmamos el modelo y el precio total (radio + instalación) por WhatsApp. No hay compromiso hasta que tú lo confirmes.</p></div>
+    </div>
+    <div class="faq-item reveal">
+      <button class="faq-q" onclick="toggleFaq(this)">¿Y si no vivo cerca de Amorebieta? <span class="plus">+</span></button>
+      <div class="faq-a"><p>La instalación la hacemos solo en nuestro taller de Amorebieta-Etxano. Si no puedes acercarte, escríbenos por WhatsApp y lo hablamos.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CTA FINAL ── -->
+<section id="cta">
+  <div class="reveal">
+    <h2>¿Le damos una vida nueva a tu salpicadero?</h2>
+    <p>Cuéntanos tu coche por WhatsApp y en un momento sabes si es compatible.</p>
+    <a href="https://wa.me/34663543982?text=Hola!%20Quiero%20informaci%C3%B3n%20sobre%20las%20radios%20Android%20para%20mi%20coche%20%F0%9F%9A%97" target="_blank" class="btn btn-primary">💬 Escribir por WhatsApp</a>
+  </div>
+</section>
+
+<footer>
+  <span>© <span id="year"></span> Radios Android para cualquier Vehículo</span>
+  <div class="f-links">
+    <button onclick="openModal('modal-legal')">Aviso Legal</button>
+    <button onclick="openModal('modal-privacidad')">Política de Privacidad</button>
+  </div>
+</footer>
+
+<div class="modal-overlay" id="modal-legal">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal('modal-legal')">&times;</button>
+    <h2>Aviso Legal</h2>
+    <p>Titular: Radios Android para cualquier Vehículo · Polígono Biarritz, 37, 48340 Amorebieta-Etxano, Bizkaia · Contacto: 663 54 39 82 (WhatsApp).</p>
+    <p>Este sitio web tiene carácter informativo sobre nuestro servicio de instalación de radios Android para vehículos, con precio único que incluye la radio y el montaje. Las citas se gestionan y confirman directamente por WhatsApp; esta web no procesa pagos ni datos de tarjetas.</p>
+  </div>
+</div>
+
+<div class="modal-overlay" id="modal-privacidad">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal('modal-privacidad')">&times;</button>
+    <h2>Política de Privacidad</h2>
+    <p>Este sitio no recopila datos mediante formularios propios. Si nos contactas por WhatsApp, los datos que nos facilites (nombre, teléfono, modelo de coche) se usan únicamente para gestionar tu consulta o pedido, y no se ceden a terceros.</p>
+    <p>Puedes ejercer tus derechos de acceso, rectificación o supresión contactando por WhatsApp al 663 54 39 82.</p>
+  </div>
+</div>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+
+window.addEventListener('scroll',()=>{
+  document.getElementById('nav').style.boxShadow = window.scrollY>20 ? '0 4px 20px rgba(0,0,0,.4)' : 'none';
+});
+
+const ham=document.getElementById('ham'), mobileNav=document.getElementById('mobileNav');
+ham.addEventListener('click',()=>mobileNav.classList.toggle('open'));
+function closeMenu(){mobileNav.classList.remove('open')}
+
+const revealEls=document.querySelectorAll('.reveal');
+const io=new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+},{threshold:.1});
+revealEls.forEach(el=>io.observe(el));
+
+function setCookieConsent(v){
+  localStorage.setItem('radiosandroid_cookie_consent', v?'accepted':'rejected');
+  document.getElementById('cookie-banner').classList.remove('show');
+}
+if(!localStorage.getItem('radiosandroid_cookie_consent')){
+  document.getElementById('cookie-banner').classList.add('show');
+}
+
+function openModal(id){document.getElementById(id).classList.add('show')}
+function closeModal(id){document.getElementById(id).classList.remove('show')}
+document.querySelectorAll('.modal-overlay').forEach(ov=>{
+  ov.addEventListener('click',e=>{ if(e.target===ov) ov.classList.remove('show'); });
+});
+
+function toggleFaq(btn){
+  const item = btn.parentElement;
+  const wasOpen = item.classList.contains('open');
+  document.querySelectorAll('.faq-item.open').forEach(el=>el.classList.remove('open'));
+  if(!wasOpen) item.classList.add('open');
+}
+</script>
+
+</body>
+</html>
